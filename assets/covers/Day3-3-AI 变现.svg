@@ -1,0 +1,41 @@
+<svg width="1800" height="766" viewBox="0 0 1800 766" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB300;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8F00;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="1800" height="766" fill="url(#bg)"/>
+  
+  <g opacity="0.1">
+    <rect x="100" y="100" width="1600" height="566" stroke="#fff" stroke-width="2" fill="none" rx="50"/>
+    <line x1="200" y1="200" x2="1600" y2="200" stroke="#fff" stroke-width="2"/>
+    <line x1="200" y1="400" x2="1600" y2="400" stroke="#fff" stroke-width="2"/>
+  </g>
+  
+  <rect x="40" y="40" width="180" height="50" rx="25" fill="rgba(0,0,0,0.3)"/>
+  <text x="130" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">AI 实战 Lab</text>
+  
+  <rect x="1620" y="40" width="140" height="50" rx="25" fill="#4CAF50"/>
+  <text x="1690" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">💰 变现指南</text>
+  
+  <text x="900" y="260" font-family="Arial, sans-serif" font-size="56" fill="#fff" text-anchor="middle" font-weight="bold" filter="url(#shadow)">AI 变现的 5 个路径</text>
+  
+  <text x="900" y="330" font-family="Arial, sans-serif" font-size="36" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="500">2026 年亲测有效</text>
+  
+  <line x1="600" y1="370" x2="1200" y2="370" stroke="rgba(255,255,255,0.8)" stroke-width="4" stroke-linecap="round"/>
+  
+  <text x="900" y="430" font-family="Arial, sans-serif" font-size="32" fill="rgba(255,255,255,0.9)" text-anchor="middle">3 个靠谱 · 2 个是坑</text>
+  
+  <text x="900" y="490" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.85)" text-anchor="middle">不画饼 · 只讲能落地的</text>
+  
+  <rect x="300" y="540" width="1200" height="100" fill="rgba(255,255,255,0.15)" rx="20"/>
+  <text x="900" y="580" font-family="Arial, sans-serif" font-size="26" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="500">✅ 内容代写 · 工作流定制 · 技能培训</text>
+  <text x="900" y="620" font-family="Arial, sans-serif" font-size="24" fill="rgba(255,255,255,0.85)" text-anchor="middle">⚠️ 谨慎：工具分销 · 跨境电商</text>
+  
+  <text x="900" y="700" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.8)" text-anchor="middle">每天一个 AI 实战小技巧</text>
+</svg>

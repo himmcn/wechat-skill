@@ -1,0 +1,47 @@
+<svg width="1800" height="766" viewBox="0 0 1800 766" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景渐变 -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#76B900;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5FA04E;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="1800" height="766" fill="url(#bg)"/>
+  
+  <!-- 装饰元素 - 科技线条 -->
+  <g opacity="0.1">
+    <line x1="0" y1="200" x2="1800" y2="200" stroke="#fff" stroke-width="2"/>
+    <line x1="0" y1="400" x2="1800" y2="400" stroke="#fff" stroke-width="2"/>
+    <line x1="0" y1="600" x2="1800" y2="600" stroke="#fff" stroke-width="2"/>
+    <circle cx="900" cy="383" r="300" stroke="#fff" stroke-width="2" fill="none"/>
+    <circle cx="900" cy="383" r="200" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- 左上角标签 -->
+  <rect x="40" y="40" width="180" height="50" rx="25" fill="rgba(0,0,0,0.3)"/>
+  <text x="130" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">AI 实战 Lab</text>
+  
+  <!-- 热点标签 -->
+  <rect x="1580" y="40" width="180" height="50" rx="25" fill="#FF5722"/>
+  <text x="1670" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">🔥 24h 热点</text>
+  
+  <!-- 主标题 -->
+  <text x="900" y="280" font-family="Arial, sans-serif" font-size="72" fill="#fff" text-anchor="middle" font-weight="bold" filter="url(#shadow)">NemoClaw 发布</text>
+  
+  <!-- 副标题 -->
+  <text x="900" y="370" font-family="Arial, sans-serif" font-size="42" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="500">Nvidia 企业级 OpenClaw 来了</text>
+  
+  <!-- 分隔线 -->
+  <line x1="600" y1="420" x2="1200" y2="420" stroke="rgba(255,255,255,0.8)" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- 核心亮点 -->
+  <text x="900" y="500" font-family="Arial, sans-serif" font-size="36" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="500">隔离沙箱 · 策略护栏 · 企业级安全</text>
+  
+  <!-- 底部品牌 -->
+  <text x="900" y="700" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.8)" text-anchor="middle">每天一个 AI 实战小技巧</text>
+</svg>

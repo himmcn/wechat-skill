@@ -1,0 +1,36 @@
+<svg width="1800" height="766" viewBox="0 0 1800 766" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="1800" height="766" fill="url(#bg)"/>
+  
+  <g opacity="0.1">
+    <circle cx="900" cy="383" r="350" stroke="#fff" stroke-width="2" fill="none"/>
+    <circle cx="900" cy="383" r="250" stroke="#fff" stroke-width="2" fill="none"/>
+  </g>
+  
+  <rect x="40" y="40" width="180" height="50" rx="25" fill="rgba(0,0,0,0.3)"/>
+  <text x="130" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">AI 实战 Lab</text>
+  
+  <rect x="1600" y="40" width="160" height="50" rx="25" fill="#FFB300"/>
+  <text x="1680" y="72" font-family="Arial, sans-serif" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">⭐ 实用测评</text>
+  
+  <text x="900" y="260" font-family="Arial, sans-serif" font-size="56" fill="#fff" text-anchor="middle" font-weight="bold" filter="url(#shadow)">Claude vs ChatGPT</text>
+  
+  <text x="900" y="330" font-family="Arial, sans-serif" font-size="36" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="500">2026 年 3 月实测对比</text>
+  
+  <line x1="600" y1="370" x2="1200" y2="370" stroke="rgba(255,255,255,0.8)" stroke-width="4" stroke-linecap="round"/>
+  
+  <text x="900" y="430" font-family="Arial, sans-serif" font-size="32" fill="rgba(255,255,255,0.9)" text-anchor="middle">10 个场景深度测试 · 不吹不黑数据说话</text>
+  
+  <text x="900" y="500" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.85)" text-anchor="middle">最终比分 8:2 · 谁更值得买？看完就知道</text>
+  
+  <text x="900" y="700" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.8)" text-anchor="middle">每天一个 AI 实战小技巧</text>
+</svg>
